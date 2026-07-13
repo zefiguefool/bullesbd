@@ -1,0 +1,15 @@
+/* ----------------------------------------------
+Google font. Usage:
+
+@supports (font-variation-settings: normal) {
+	html { font-family: 'Londrina Sketch', sans-serif; }
+}
+---------------------------------------------- */
+
+@font-face {
+  font-family: "Londrina Sketch";
+  font-weight: 100 900; /* stylelint-disable-line font-weight-notation */
+  font-style: normal;
+  font-display: swap;
+  src: url(../fonts/londrina/LondrinaSketch-Regular.ttf) format("truetype");
+}
